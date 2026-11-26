@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "app": "Unified Music",
+  "version": "1.1.1",
+  "buildNumber": 4,
+  "publishedAt": "REPLACE_WITH_ISO_8601_UTC",
+  "releaseUrl": "https://github.com/Xarol9/Unified-Music-Releases/releases/tag/v1.1.1",
+  "releaseNotes": "Unified Music 1.1.1",
+  "downloads": {
+    "linux": {
+      "x86_64": {
+        "fileName": "Unified-Music-Linux-x86_64-1.1.1.tar.gz",
+        "url": "https://github.com/Xarol9/Unified-Music-Releases/releases/download/v1.1.1/Unified-Music-Linux-x86_64-1.1.1.tar.gz",
+        "sha256": null,
+        "sizeBytes": null
+      }
+    },
+    "windows": {
+      "x86_64": {
+        "fileName": "Unified-Music-Windows-1.1.1-Setup.exe",
+        "url": "https://github.com/Xarol9/Unified-Music-Releases/releases/download/v1.1.1/Unified-Music-Windows-1.1.1-Setup.exe",
+        "sha256": null,
+        "sizeBytes": null
+      }
+    },
+    "android": {
+      "universal": {
+        "fileName": "Unified-Music-1.1.1.apk",
+        "url": "https://github.com/Xarol9/Unified-Music-Releases/releases/download/v1.1.1/Unified-Music-1.1.1.apk",
+        "sha256": null,
+        "sizeBytes": null
+      }
+    }
+  }
+}
